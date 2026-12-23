@@ -1,0 +1,50 @@
+// Real-world application per subtopic (APPS) and per topic (TAPPS). Section A: topics 1-5.
+window.APPS = window.APPS || {};
+window.TAPPS = window.TAPPS || {};
+(function () {
+  function A(c, t) { window.APPS[c] = t; }
+  window.TAPPS["1"] = "Every online service you use depends on it: browsing, e-mail, video calls, mobile banking (eSewa, Khalti), online exam forms, CCTV and office LANs.";
+  window.TAPPS["2"] = "It is inside every computer, mobile phone, ATM, car engine controller and washing machine: the CPU, memory and I/O design decide how fast and cheaply they work.";
+  window.TAPPS["3"] = "All digital devices are built from it: calculators, mobile chips, traffic-light controllers, digital clocks, lift controllers and memory cards.";
+  window.TAPPS["4"] = "It powers and drives every electronic gadget: phone chargers, speakers, power supplies, UPS and inverters, transformers on poles and sensor circuits.";
+  window.TAPPS["5"] = "It lets information travel without wires or over long distances: FM radio, TV, mobile network, Wi-Fi, satellite and fibre internet.";
+
+  A("1.1", "Sending a Viber/WhatsApp message: the app, TCP, IP, Wi-Fi and the radio signal each do one layer's job, so any layer can be changed without breaking the others.");
+  A("1.2", "Your home Wi-Fi router and office switch: they use MAC addresses to deliver frames inside the LAN, and ARP finds which device owns which IP.");
+  A("1.3", "Your ISP (Nepal Telecom, WorldLink) routes your packets across many routers to Google's server using IP addresses and routing protocols such as OSPF.");
+  A("1.4", "TCP carries file downloads and online banking because it must be reliable; UDP carries live video calls and online games because speed matters more than a lost packet.");
+  A("1.5", "Opening a website: DNS finds the IP, HTTP fetches the page; FTP uploads website files; SMTP/IMAP send and read Gmail; sockets are what the apps use underneath.");
+  A("1.6", "Google Search, Facebook and cloud services run on thousands of cooperating servers (clusters), so the service keeps working even when some machines fail.");
+  A("2.1", "Phones use RISC (ARM) chips for low power; PCs and servers use CISC (x86); microcontrollers often use Harvard design to fetch code and data at the same time.");
+  A("2.2", "When you press a key, the CPU runs the fetch-decode-execute cycle; buses carry the data between the CPU, RAM and the keyboard controller.");
+  A("2.3", "Every calculation in a spreadsheet becomes arithmetic and logical instructions (ADD, AND, CMP) executed by the processing unit.");
+  A("2.4", "Array access in a program uses indexed addressing; a constant like 10 uses immediate mode; a pointer uses indirect mode.");
+  A("2.5", "Keyboard and mouse use interrupts; a hard disk or network card copies large blocks to RAM by DMA so the CPU is free for other work.");
+  A("2.6", "Calculators and the CPU's ALU use two's complement for negative numbers; graphics cards and scientific software use IEEE 754 floating point.");
+  A("2.7", "Your phone's RAM, the CPU cache and the SSD form a memory hierarchy; virtual memory lets many apps run even when RAM is nearly full.");
+  A("2.8", "The 8086 family taught the PC design; the same ideas run in embedded boards where a chip reads switches and drives displays through 8255-type I/O chips.");
+  A("3.1", "A digital watch and a mobile phone store everything as binary; an old analog watch and a dial thermometer show continuous values.");
+  A("3.2", "A bank-vault alarm: an AND gate fires only when the door is open AND the system is armed.");
+  A("3.3", "A lift's floor-selection logic and a seven-segment display decoder are combinational circuits: the output depends only on the present inputs.");
+  A("3.4", "A traffic-light controller and a digital lock need memory of the previous state, so they use flip-flops and state machines.");
+  A("3.5", "The adder inside every calculator and CPU ALU is built from full adders; subtractors and comparators work the same way.");
+  A("3.6", "A multiplexer selects one of many inputs (a TV selecting a channel); a decoder turns a binary code into one of many outputs (a memory chip picking a row).");
+  A("3.7", "A digital clock counts seconds with counters; a shift register converts serial data from a USB or remote into parallel data.");
+  A("3.8", "TTL chips were used in classroom trainers and old computers; CMOS is in every mobile processor and battery-powered device because it uses very little power.");
+  A("3.9", "A digital thermometer uses an ADC to read the sensor voltage; a phone's speaker uses a DAC to turn stored audio into sound.");
+  A("3.10", "RAM in your computer, ROM/Flash holding the phone's start-up code, and pen drives and SSDs all use the memory devices studied here.");
+  A("4.1.1", "Finding the current in a phone-charger circuit or sizing a resistor for an LED uses Ohm's law, KCL and KVL.");
+  A("4.1.2", "The household 230 V, 50 Hz supply is AC; power factor and impedance decide how much electricity a motor or fan really wastes.");
+  A("4.1.3", "The transformer on the electric pole steps 11 kV down to 230 V, and a phone adapter steps 230 V down to 5 V.");
+  A("4.1.4", "A speaker's crossover uses filters to send bass to the woofer and treble to the tweeter; the time constant sets how fast a camera-flash capacitor charges.");
+  A("4.2.1", "Diodes turn AC into DC in every mobile charger; a Zener diode gives a steady voltage; transistors are the switches inside every chip.");
+  A("4.2.2", "Engineers model a transistor with h-parameters or the r-e model to calculate an amplifier's gain on paper before building it.");
+  A("4.2.3", "Biasing sets the transistor's operating point so a microphone preamplifier amplifies a weak voice without distortion.");
+  A("4.2.4", "A radio or audio amplifier's frequency response tells which sounds (bass to treble) it can amplify equally well.");
+  A("4.2.5", "Power amplifiers drive loudspeakers; negative feedback makes hi-fi sound clean; oscillators make the clock signal and radio carrier.");
+  A("4.2.6", "Op-amps are in sensors, audio mixers, ECG machines and active filters: they amplify tiny signals and add or compare voltages.");
+  A("5.1", "FM radio: the microphone is the source, the transmitter modulates and sends, the air is the channel, and your radio is the receiver.");
+  A("5.2", "AM and FM radio use analog modulation; mobile data, Wi-Fi and digital TV use digital modulation such as PSK and QAM.");
+  A("5.3", "Parity and CRC catch errors in network frames and files; the error-correcting code in a CD, QR code or satellite link repairs damaged data without resending it.");
+  A("5.4", "A mobile network engineer checks SNR and BER to see why a call drops or a video buffers in a weak-signal area.");
+})();

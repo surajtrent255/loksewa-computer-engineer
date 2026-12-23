@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loksewa Paper II - Computer Engineer Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <button id="menuBtn" class="icon-btn" aria-label="Toggle topic list">&#9776;</button>
+    <h1>Paper II &middot; Computer Engineer <span>Technical Subject</span></h1>
+    <div class="top-tools">
+      <input id="search" type="search" placeholder="Search topics, tricks, keywords..." aria-label="Search notes">
+      <label class="switch" title="Show only the memory tricks for fast revision">
+        <input id="tricksOnly" type="checkbox"> Tricks only
+      </label>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav id="sidebar" aria-label="Topics">
+      <div class="progress">
+        <div class="bar"><div id="barFill"></div></div>
+        <small id="progressText">0 subtopics revised</small>
+      </div>
+      <div id="navList"></div>
+      <button id="resetBtn" class="link-btn">Reset progress</button>
+    </nav>
+
+    <main id="content">
+      <section class="intro">
+        <h2>How to use these notes</h2>
+        <ul>
+          <li>Paper II is <b>100 marks, 3 hours, subjective</b>: 2 &times; 5, 7 &times; 10 and 1 &times; 20. Sections A / B / C weigh 34% / 36% / 30%.</li>
+          <li>Every syllabus subtopic has <b>one trick (a one-liner)</b>, a <b>one-line definition of every term</b>, an <b>examiner line</b> (a polished opening sentence), a <b>diagram</b>, <b>5 important points</b> and a <b>practical example</b> to end the answer.</li>
+          <li>Use <b>Tricks only</b> for a fast revision pass, then read the 5 points. Tick <b>Revised</b> when you can explain it without looking.</li>
+          <li>Write exam answers with a definition, a diagram or formula, and one example.</li>
+        </ul>
+      </section>
+      <div id="topics"></div>
+      <p id="empty" hidden>No topic matches your search.</p>
+    </main>
+  </div>
+
+  <script src="notes.js"></script>
+  <script src="subs-a.js"></script>
+  <script src="subs-b.js"></script>
+  <script src="subs-c.js"></script>
+  <script src="extra.js"></script>
+  <script src="defs-a.js"></script>
+  <script src="defs-b.js"></script>
+  <script src="defs-c.js"></script>
+  <script src="defs-d.js"></script>
+  <script src="defs-topics.js"></script>
+  <script src="expl-a.js"></script>
+  <script src="expl-b.js"></script>
+  <script src="expl-c.js"></script>
+  <script src="expl-topics.js"></script>
+  <script src="more-a.js"></script>
+  <script src="more-b.js"></script>
+  <script src="more-c.js"></script>
+  <script src="fullforms.js"></script>
+<script src="apps-a.js"></script>
+<script src="apps-b.js"></script>
+<script src="apps-c.js"></script>
+<script src="apps-d.js"></script>
+<script src="draw.js"></script>
+  <script src="diagrams.js"></script>
+  <script src="diagrams-hw.js"></script>
+  <script src="concept-a.js"></script>
+  <script src="concept-b.js"></script>
+  <script src="concept-c.js"></script>
+  <script src="pics.js"></script>
+  <script src="mapon.js"></script>
+  <script src="story2.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
